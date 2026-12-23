@@ -6,59 +6,25 @@
  *     TreeNode *right;
  *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
  *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left),
-right(right) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
-
+ */
 class Solution {
 public:
+vector<int> ans;
+void solve(TreeNode* root){
+    if(root == NULL){
+        return ;
 
-void solve(TreeNode* root , vector<int> &ans){
-    if(root == NULL) return;
-
-    ans.push_back(root-> val);
-    solve(root -> left , ans);
-    solve(root -> right , ans);
-
+    }
+    ans.push_back(root -> val);
+    solve(root -> left);
+    solve(root -> right);
 
 }
     vector<int> preorderTraversal(TreeNode* root) {
-        vector<int> ans;
-        solve(root , ans);
+        solve(root);
         return ans;
-
-
-    }
-};
-*/
-
-// USING ITERATIVE APPROACH -> STACK:
-
-class Solution {
-public:
-    vector<int> preorderTraversal(TreeNode* root) {
-
-
-        vector<int> p;
-                if(root == NULL) return p;
-
-
-        stack<TreeNode*> s;
-
-        s.push(root);
-
-        while (!s.empty()) {
-
-            TreeNode* Node = s.top();
-            s.pop();
-
-            p.push_back(Node -> val);
-
-            if (Node->right != NULL)
-                s.push(Node -> right);
-            if (Node->left != NULL)
-                s.push(Node -> left);
-        }
-        return p;
+        
     }
 };
