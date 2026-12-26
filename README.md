@@ -368,6 +368,7 @@
 | [0203-remove-linked-list-elements](https://github.com/adityasengarr01/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/adityasengarr01/DSA/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/adityasengarr01/DSA/tree/master/0237-delete-node-in-a-linked-list) |
+| [0707-design-linked-list](https://github.com/adityasengarr01/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/adityasengarr01/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Divide and Conquer
 |  |
@@ -556,4 +557,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/adityasengarr01/DSA/tree/master/0005-longest-palindromic-substring) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/adityasengarr01/DSA/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
